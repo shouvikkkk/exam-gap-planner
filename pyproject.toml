@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exam-gap-planner"
+version = "0.1.0"
+description = "Turn your board-exam datesheet into a day-by-day revision plan"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[project.scripts]
+exam-gap-planner = "examgap.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["examgap*"]
